@@ -1,8 +1,8 @@
 ## Start
 
 * [Home](https://github.com/jdsmith2816/delvui/wiki)
-* [Placeholder]()
-* [Placeholder]()
+* [Placeholder](https://github.com/jdsmith2816/delvui/wiki)
+* [Placeholder](https://github.com/jdsmith2816/delvui/wiki)
 
 ## Jobs
 
