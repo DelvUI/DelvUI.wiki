@@ -1,6 +1,6 @@
 ## Start
 
-* [Home](https://github.com/jdsmith2816/delvui/wiki/DelvUI)
+* [Home](https://github.com/jdsmith2816/delvui/wiki)
 * [Placeholder]()
 * [Placeholder]()
 
