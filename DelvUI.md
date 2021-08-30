@@ -1,6 +1,3 @@
-## **A plugin for Dalamud that aims to replicate the ElvUI experience in FFXIV**
-
-
 ![image](https://i.imgur.com/AmbyNFD.png)
 
 ## **Contributing**  
