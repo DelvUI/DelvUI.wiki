@@ -1,17 +1,17 @@
 ## Start
 
-* [Home 1]()
-* [Home 2]()
-* [Home 3]()
+* [Home](https://github.com/jdsmith2816/delvui/wiki/DelvUI)
+* [Placeholder]()
+* [Placeholder]()
 
 ## Jobs
 
-* [Job 1]()
-* [Job 2]()
-* [Job 3]()
-* [Job 4]()
-* [Job 5]()
+* [Tanks]()
+* [Healer]()
+* [Melee]()
+* [Ranged]()
+* [Caster]()
 
 ## Links
 
-* [Discord Server]()
+* [Discord Invite](https://discord.gg/xzde5qQayh)
