@@ -1,4 +1,4 @@
-**DelvUI is a plugin for Dalamud that aims to replicate the ElvUI experience in Final Fantasy XIV. There's also a lot of inspiration taken from ToxiUI.**
+**DelvUI is a plugin for Dalamud that aims to replicate the ElvUI experience in Final Fantasy XIV**
 
 ***
 
