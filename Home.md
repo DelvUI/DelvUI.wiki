@@ -1,19 +1,5 @@
-# Landing Page
+**DelvUI is a plugin for Dalamud that aims to replicate the ElvUI experience in Final Fantasy XIV. There's also a lot of inspiration taken from ToxiUI.**
 
-### Template 1
+***
 
-### Template 2
-
-### Template 3
-
-### Template 4
-
-### Template 5
-
-### Template 6
-
-### Template 7
-
-### Template 8
-
-### Template 9
+![image](https://i.imgur.com/AmbyNFD.png)
