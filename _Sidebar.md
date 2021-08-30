@@ -6,11 +6,11 @@
 
 ## Jobs
 
-* [Tanks]()
-* [Healer]()
-* [Melee]()
-* [Ranged]()
-* [Caster]()
+* [Tanks](https://github.com/jdsmith2816/delvui/wiki/Tanks)
+* [Healer](https://github.com/jdsmith2816/delvui/wiki/Healer)
+* [Melee](https://github.com/jdsmith2816/delvui/wiki/Melee)
+* [Ranged](https://github.com/jdsmith2816/delvui/wiki/Ranged)
+* [Caster](https://github.com/jdsmith2816/delvui/wiki/Caster)
 
 ## Links
 
