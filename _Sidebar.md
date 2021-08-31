@@ -15,7 +15,7 @@
 ## Other Jobs
 * [Crafter](https://github.com/DelvUI/DelvUI/wiki/Crafter)
 * [Farmer](https://github.com/DelvUI/DelvUI/wiki/Farmer)
-* [Low Classes](https://github.com/DelvUI/DelvUI/wiki/Low Classes)
+* [Low Jobs](https://github.com/DelvUI/DelvUI/wiki/Classes)
 
 ## Links
 
