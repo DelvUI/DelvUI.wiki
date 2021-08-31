@@ -4,6 +4,10 @@
 * [Contributing](https://github.com/DelvUI/DelvUI/wiki/Contributing)
 * [Documentation](https://github.com/DelvUI/DelvUI/wiki/Documentation)
 
+## Features
+
+* [Custom Config](https://github.com/DelvUI/DelvUI/Config)
+
 ## Main Jobs
 
 * [Tanks](https://github.com/DelvUI/DelvUI/wiki/Tanks)
