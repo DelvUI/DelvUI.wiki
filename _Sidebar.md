@@ -23,5 +23,5 @@
 
 ## Links
 
-* [Discord](https://discord.gg/xzde5qQayh)
+* [Discord](https://discord.gg/delvui)
 * [Tools](https://github.com/DelvUI/DelvUI/wiki/Tools)
