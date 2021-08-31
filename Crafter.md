@@ -2,49 +2,49 @@
 **DelvUI Crafter Layouts - Click on the preview images for a YouTube video**
 ***
 
-### Carpenter
+### CRP - Carpenter
 
 Needs Video
 
 ***
 
-### Blacksmith
+### BSM - Blacksmith
 
 Needs Video
 
 ***
 
-### Armorer
+### ARM - Armorer
 
 Needs Video
 
 ***
 
-### Goldsmith
+### GSM - Goldsmith
 
 Needs Video
 
 ***
 
-### Leatherworker
+### LTW - Leatherworker
 
 Needs Video
 
 ***
 
-### Weaver
+### WVR - Weaver
 
 Needs Video
 
 ***
 
-### Alchemist
+### ALC - Alchemist
 
 Needs Video
 
 ***
 
-### Culinarian
+### CUL - Culinarian
 
 Needs Video
 
