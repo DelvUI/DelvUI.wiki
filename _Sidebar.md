@@ -6,7 +6,7 @@
 
 ## Features
 
-* [Custom Config](https://github.com/DelvUI/DelvUI/Config)
+* [Custom Config](https://github.com/DelvUI/DelvUI/wiki/Config)
 
 ## Main Jobs
 
