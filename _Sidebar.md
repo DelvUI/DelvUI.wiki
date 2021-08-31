@@ -24,3 +24,4 @@
 ## Links
 
 * [Discord Invite](https://discord.gg/xzde5qQayh)
+* [Tools](https://github.com/DelvUI/DelvUI/wiki/Tools)
