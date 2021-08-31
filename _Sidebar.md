@@ -1,8 +1,8 @@
 ## Start
 
 * [Home](https://github.com/DelvUI/DelvUI/wiki)
-* [Contributing](https://github.com/DelvUI/DelvUI/Contributing)
-* [Documentation](https://github.com/DelvUI/DelvUI/Documentation)
+* [Contributing](https://github.com/DelvUI/DelvUI/wiki/Contributing)
+* [Documentation](https://github.com/DelvUI/DelvUI/wiki/Documentation)
 
 ## Main Jobs
 
@@ -13,9 +13,9 @@
 * [Caster](https://github.com/DelvUI/DelvUI/wiki/Caster)
 
 ## Other Jobs
-* [Crafter]()
-* [Farmer]()
-* [Low Classes]()
+* [Crafter](https://github.com/DelvUI/DelvUI/wiki/Crafter)
+* [Farmer](https://github.com/DelvUI/DelvUI/wiki/Farmer)
+* [Low Classes](https://github.com/DelvUI/DelvUI/wiki/Low Classes)
 
 ## Links
 
