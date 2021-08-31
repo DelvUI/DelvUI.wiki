@@ -4,7 +4,7 @@
 
 ### BRD - Bard
 
-[![BRD](https://img.youtube.com/vi/bnwpUAuPWuc/0.jpg)](https://www.youtube.com/watch?v=bnwpUAuPWuc "DelvUI BRD")
+[![BRD](https://img.youtube.com/vi/EVjMwyxq04w/0.jpg)](https://www.youtube.com/watch?v=EVjMwyxq04w "DelvUI BRD")
 
 ***
 
