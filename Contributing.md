@@ -1,1 +1,4 @@
-# WIP
+## **Contributing**  
+
+You can help us contributing job packs or anything that's still missing.  
+Hop in over on our Discord: https://discord.gg/xzde5qQayh  
