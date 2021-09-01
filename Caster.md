@@ -17,11 +17,3 @@
 ### SMN - Summoner
 
 [![SMN](https://img.youtube.com/vi/AvMa03LL4AI/0.jpg)](https://www.youtube.com/watch?v=AvMa03LL4AI "DelvUI SMN")
-
-***
-
-### BLU - Blue Mage
-
-Needs Video
-
-***
