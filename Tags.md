@@ -47,7 +47,7 @@ There are several tag for formatting the text shown at the healthbar and target 
 **[mana:deficit]** - Displays deficite mana  
 **[mana:deficit-short]** - Displays deficite in kilo format  
 
-## MISC Tags
+## Misc Tags
 
 **[level]** - Displays current level  
 **[company]** - Displays company name  
