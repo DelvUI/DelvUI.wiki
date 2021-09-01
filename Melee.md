@@ -10,7 +10,7 @@ Needs Video
 
 ### SAM - Samurai
 
-Needs Video
+https://www.youtube.com/watch?v=yZy35F1FlgA
 
 ***
 
@@ -22,6 +22,6 @@ Needs Video
 
 ### NIN - Ninja
 
-Needs Video
+https://www.youtube.com/watch?v=AOc_GAbengk
 
 ***
