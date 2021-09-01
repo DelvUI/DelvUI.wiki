@@ -10,7 +10,7 @@ Needs Video
 
 ### SAM - Samurai
 
-[![SAM](https://img.youtube.com/vi/yZy35F1FlgA/0.jpg)](https://www.youtube.com/watch?v=yZy35F1FlgA "DelvUI SAM")
+[![SAM](https://img.youtube.com/vi/y3WAUYfnsCA/0.jpg)](https://www.youtube.com/watch?v=y3WAUYfnsCA "DelvUI SAM")
 
 ***
 
