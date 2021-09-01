@@ -19,9 +19,7 @@
 * [Caster](https://github.com/DelvUI/DelvUI/wiki/Caster)
 
 ## Other Jobs
-* [Crafter](https://github.com/DelvUI/DelvUI/wiki/Crafter)
-* [Farmer](https://github.com/DelvUI/DelvUI/wiki/Farmer)
-* [Low Jobs](https://github.com/DelvUI/DelvUI/wiki/Classes)
+* [Land/Hand/Low Jobs](https://github.com/DelvUI/DelvUI/wiki/OtherJobs)
 
 ## Links
 
