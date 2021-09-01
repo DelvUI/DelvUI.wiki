@@ -8,6 +8,7 @@
 ## Features
 
 * [Custom Config](https://github.com/DelvUI/DelvUI/wiki/Config)
+* [Custom Texts](https://github.com/DelvUI/DelvUI/wiki/Tags)
 
 ## Main Jobs
 
