@@ -1,7 +1,5 @@
-**Text Formatting in DelvUI**  
-
 ***
-There are several tag for formatting the text shown at the healthbar and target healthbar
+There are several Tags for formatting the text shown at the healthbar and target healthbar
 
 ***
 
