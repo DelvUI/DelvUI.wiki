@@ -19,7 +19,7 @@
 * [Caster](https://github.com/DelvUI/DelvUI/wiki/Caster)
 
 ## Other Jobs
-* [Land/Hand/Low Jobs](https://github.com/DelvUI/DelvUI/wiki/OtherJobs)
+* [Land/Hand/Low Jobs](https://github.com/DelvUI/DelvUI/wiki/Other-Jobs)
 
 ## Links
 
