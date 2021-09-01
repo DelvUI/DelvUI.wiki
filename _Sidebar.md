@@ -3,7 +3,6 @@
 * [Home](https://github.com/DelvUI/DelvUI/wiki)
 * [Apply](https://github.com/DelvUI/DelvUI/wiki/Apply)
 * [Contributing](https://github.com/DelvUI/DelvUI/wiki/Contributing)
-* [Documentation](https://github.com/DelvUI/DelvUI/wiki/Documentation)
 
 ## Features
 
