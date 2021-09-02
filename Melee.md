@@ -16,7 +16,7 @@ Needs Video
 
 ### MNK - Monk
 
-[![MNK](https://img.youtube.com/vi/IUk0fz6of3c/0.jpg)](https://www.youtube.com/watch?v=IUk0fz6of3c "DelvUI MNK")
+[![MNK](https://img.youtube.com/vi/zJnnLBVyP5s/0.jpg)](https://www.youtube.com/watch?v=zJnnLBVyP5s "DelvUI MNK")
 
 ***
 
