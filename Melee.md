@@ -22,6 +22,6 @@ Needs Video
 
 ### NIN - Ninja
 
-[![NIN](https://img.youtube.com/vi/AOc_GAbengk/0.jpg)](https://www.youtube.com/watch?v=AOc_GAbengk "DelvUI NIN")
+[![NIN](https://img.youtube.com/vi/KrjShAioeX0/0.jpg)](https://www.youtube.com/watch?v=KrjShAioeX0 "DelvUI NIN")
 
 ***
