@@ -2,16 +2,10 @@
 
 ***
 
-**How can I gain access to DelvUI?**  
+**How do I install DelvUI?**
+You will find the option to install DelvUI in Dalamud Plugins.  
+You will need to have the checkbox get plugin testing builds enabled.  
 
-Currently DelvUI is not ready for general distribution.  
-However, the source code is public available on GitHub.  
-If you know how to tinker with it and build the file feel free.  
-Contributors (PR) are greatly appreciated.  
-
-Once a few key features are finished in the near future an initial release will happen.  
-
-• At this moment there are only a few people testing the project.  
-• We will update everyone on Discord as we make progress towards a release.  
-
-Thanks for your patience and understanding!  
+**Where do I get Dalamud?**
+Dalamud is an option to get when you install XIVQuickLauncher.  
+https://goatcorp.github.io  
