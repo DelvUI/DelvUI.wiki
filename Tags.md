@@ -54,7 +54,7 @@ There are several Tags for formatting the text shown at the healthbar and target
 **[mana:deficit]** - Displays deficite mana  
 **[mana:deficit-short]** - Displays deficite in kilo format  
 
-## Experience Tags
+## Experience Tags (Beta3 only)
 **[exp:current]** - Displays full current experience  
 **[exp:current-short]** - Displays current experience in kilo format  
 **[exp:required]** - Displays full required experience  
