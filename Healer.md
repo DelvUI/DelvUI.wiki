@@ -12,6 +12,4 @@
 
 ### AST - Astrologian
 
-Needs Video
-
 ***
