@@ -2,16 +2,35 @@
 
 ***
 
-**How do I install DelvUI?**  
+**How do I install DelvUI?**
+DelvUI is available in Dalamud Plugins.
 
-You will find the option to install DelvUI in Dalamud Plugins.  
-You will need to have the checkbox get plugin testing builds enabled.  
+**Where do I get Dalamud?**
+You have to install XIVLauncher and use it to launch the game.
+https://goatcorp.github.io
 
-**Where do I get Dalamud?**  
+**How long does it take for DelvUI and Dalamud to work after a patch?**
+It's impossible to know. Each patch is different and the impact
+it can have on Dalamud or DelvUI is always unknown.
+We'll never be able to provide an ETA. Please wait patiently on patch days :).
 
-Dalamud is an option to get when you install XIVQuickLauncher.  
-https://goatcorp.github.io  
+**Why is DelvUI covering the game windows / menues?**
+You need to enable Misc > Window Clipping.
+Make sure to read the instructions in the config window,
+as this feature is known to cause crashes to a small
+portion of users.
 
-**(NEW) DelvUI v0.5.0.0 Setup & Configuration video by Whiiskeyz**  
+**Is this bannable?**
+Third Party Programs are against the ToS. Use it at your own risk.
+See https://www.youtube.com/watch?v=e_i6mjiGerU
 
-**https://www.youtube.com/watch?v=wpxQKyNGJYo**
+**Does DelvUI work in PVP?**
+No consideration has been given to PVP at this time.
+
+**Where do I report bugs?**
+https://github.com/DelvUI/DelvUI/issues/new/choose
+
+**Why don't my icons look squared?**
+You need MaterialUI. We recommend to use Penumbra to run it.
+A guide and faq can be found on the MaterialUI Discord.
+See <#879335622127534140> for an invite.
