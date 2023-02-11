@@ -72,8 +72,8 @@ Note: The examples are assuming the unit's max health is 100000 and it's current
 | `[health:current-short]` | Current HP in kilo format | 50.0K |
 | `[health:max]` | Max HP | 100000 |
 | `[health:max-short]` | Max HP in kilo format | 100.0K |
-| `[health:percent]` | Current HP % | 50% |
-| `[health:percent-decimal]` | Current HP % including 1 decimal (100% displays as 100% still) | 50.0% |
+| `[health:percent]` | Current HP % | 50 |
+| `[health:percent-decimal]` | Current HP % including 1 decimal (100% displays as 100% still) | 50.0 |
 | `[health:deficit]` | Total HP missing (nothing is HP were full) | -50000 |
 | `[health:deficit-short]` | Total HP missing in kilo format (nothing is HP were full) | -50.0K |
 | `[health:current-percent]` | Current HP % if the unit is not at 100%, otherwise Current HP | 50% (100000 if HP were full) |
@@ -89,8 +89,8 @@ Note: The examples are assuming the unit's max mana is 10000 and it's current ma
 | `[mana:current-short]` | Current MP/GP/CP in kilo format | 5.0K |
 | `[mana:max]` | Max MP/GP/CP | 10000 |
 | `[mana:max-short]` | Max MP/GP/CP in kilo format | 10.0K |
-| `[mana:percent]` | Current MP/GP/CP % | 50% |
-| `[mana:percent-decimal]` | Current MP/GP/CP % including 1 decimal (100% displays as 100% still) | 50.0% |
+| `[mana:percent]` | Current MP/GP/CP % | 50 |
+| `[mana:percent-decimal]` | Current MP/GP/CP % including 1 decimal (100% displays as 100% still) | 50.0 |
 | `[mana:deficit]` | Total MP/GP/CP missing (nothing is MP/GP/CP were full) | -5000 |
 | `[mana:deficit-short]` | Total MP/GP/CP missing in kilo format (nothing is HP were full) | -5.0K |
 | `[mana:current-percent]` | Current MP/GP/CP % if the unit is not at 100%, otherwise Current MP/GP/CP | 50% (10000 if HP were full) |
@@ -107,7 +107,7 @@ Note: The examples are assuming the player's experience in their current level i
 | `[exp:required-short]` | Total XP required in kilo format | 4.0M |
 | `[exp:rested]` | Rested XP | 10000000 |
 | `[exp:rested-short]` | Rested XP in kilo format | 10.0M |
-| `[exp:percent]` | Current XP % | 50% |
+| `[exp:percent]` | Current XP % | 50 |
 
 ## Misc Tags
 
