@@ -2,6 +2,8 @@
 
 ***
 
+Join our [Discord server](https://discord.gg/xzde5qQayh) if you need assistance or have suggestions.
+
 ## FAQ
 
 ### How do I install DelvUI?
