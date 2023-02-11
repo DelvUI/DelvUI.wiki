@@ -1,8 +1,25 @@
-All labels can have text tags to format specific data of a unit.
 
-#  Name Tags
+# Format Groups
 
-## Generic
+You can have entirely different formats depending for players and NPCs.<br>
+To define a format group use `{unitType=<text>}` (possible unitTypes are `player` and `npc`).<br>
+A group defined for a unitType will be ignored for other unitTypes.<br>
+The text inside a format group can use text tags.<br>
+<br>
+Examples:<br>
+- `{player=Lv [level]  [name:initials]}{npc=[distance]y  [name]}`
+    - Will display "Lv 90  J. D." for a level 90 player named "John Doe".
+    - Will display "30y  Striking Dummy" for a Striking Dummy NPC that is 30 yalms away from you.
+
+- `{npc=[health:current-short] / [health:percent]%}{player=[health:current-short]}`
+    - Will display "69.4K" for a player with 69420 HP.
+    - Will display "4.2M / 100%" for an npc with 4200000 HP at full health.
+
+# Text Tags
+
+##  Name Tags
+
+### Generic
 Note: The examples are assuming the unit's name is "John Doe".
 
 | Tag | Description | Example |
@@ -12,7 +29,7 @@ Note: The examples are assuming the unit's name is "John Doe".
 | `[name:last]` | Last name | Doe |
 | `[name:initials]` | Initials | J. D. |
 
-## Player only
+### Player only
 They behave exactly like the generic tags, but will only display if the unit is a player.<br>
 Note: The examples are assuming the player's name is "John Doe".
 
@@ -23,7 +40,7 @@ Note: The examples are assuming the player's name is "John Doe".
 | `[player_name:last]` | Last name | Doe |
 | `[player_name:initials]` | Initials | J. D. |
 
-## NPC only
+### NPC only
 They behave exactly like the generic tags, but will only display if the unit is a NPC.<br>
 Note: The examples are assuming the npc's name is "Striking Dummy".
 
@@ -34,7 +51,7 @@ Note: The examples are assuming the npc's name is "Striking Dummy".
 | `[npc_name:last]` | Last name | Dummy |
 | `[npc_name:initials]` | Initials | S. D. |
 
-## Length cap for names
+### Length cap for names
 By adding `.#` (# being a number) at the end of a name tag, you can limit it's length.<br>
 This works for all types of name tags.<br>
 <br>
@@ -46,7 +63,7 @@ Examples assuming the unit's name is "John Doe":<br>
 `[name:initials.3] [name:last]` = "J. Doe"<br>
 
 
-# Health Tags
+## Health Tags
 Note: The examples are assuming the unit's max health is 100000 and it's current health is 50000.<br>
 
 | Tag | Description | Example |
@@ -62,7 +79,7 @@ Note: The examples are assuming the unit's max health is 100000 and it's current
 | `[health:current-percent]` | Current HP % if the unit is not at 100%, otherwise Current HP | 50% (100000 if HP were full) |
 | `[health:current-percent-short]` | Current % HP if the unit is not at 100%, otherwise Current HP in kilo format | 50% (100.0K if HP were full ) |
 
-# Mana Tags
+## Mana Tags
 These work for MP, GP and CP.<br>
 Note: The examples are assuming the unit's max mana is 10000 and it's current mana is 5000.<br>
 
@@ -79,7 +96,7 @@ Note: The examples are assuming the unit's max mana is 10000 and it's current ma
 | `[mana:current-percent]` | Current MP/GP/CP % if the unit is not at 100%, otherwise Current MP/GP/CP | 50% (10000 if HP were full) |
 | `[mana:current-percent-short]` | Current % MP/GP/CP if the unit is not at 100%, otherwise Current MP/GP/CP in kilo format | 50% (10.0K if HP were full ) |
 
-# Experience Tags
+## Experience Tags
 Note: The examples are assuming the player's experience in their current level is 2000000, the total experience required to level up is 4000000 and the rested experience is 10000000.
 
 | Tag | Description | Example |
@@ -92,7 +109,7 @@ Note: The examples are assuming the player's experience in their current level i
 | `[exp:rested-short]` | Rested XP in kilo format | 10.0M |
 | `[exp:percent]` | Current XP % | 50% |
 
-# Misc Tags
+## Misc Tags
 
 | Tag | Description |
 | ----| ----------- |
