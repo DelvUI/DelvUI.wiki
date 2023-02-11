@@ -47,7 +47,7 @@ Examples assuming the unit's name is "John Doe":<br>
 
 
 # Health Tags
-Note: The examples are assuming the unit's max health is 100000, and it's current health is 50000.<br>
+Note: The examples are assuming the unit's max health is 100000 and it's current health is 50000.<br>
 
 | Tag | Description | Example |
 | ----| ----------- | ------- |
@@ -64,7 +64,7 @@ Note: The examples are assuming the unit's max health is 100000, and it's curren
 
 # Mana Tags
 These work for MP, GP and CP.<br>
-Note: The examples are assuming the unit's max mana is 10000, and it's current mana is 5000.<br>
+Note: The examples are assuming the unit's max mana is 10000 and it's current mana is 5000.<br>
 
 | Tag | Description | Example |
 | ----| ----------- | ------- |
@@ -79,19 +79,26 @@ Note: The examples are assuming the unit's max mana is 10000, and it's current m
 | `[mana:current-percent]` | Current MP/GP/CP % if the unit is not at 100%, otherwise Current MP/GP/CP | 50% (10000 if HP were full) |
 | `[mana:current-percent-short]` | Current % MP/GP/CP if the unit is not at 100%, otherwise Current MP/GP/CP in kilo format | 50% (10.0K if HP were full ) |
 
+# Experience Tags
+Note: The examples are assuming the player's experience in their current level is 2000000, the total experience required to level up is 4000000 and the rested experience is 10000000.
 
-## Experience Tags (Beta3 only)
-**[exp:current]** - Displays full current experience  
-**[exp:current-short]** - Displays current experience in kilo format  
-**[exp:required]** - Displays full required experience  
-**[exp:required-short]** - Displays required experience in kilo format  
-**[exp:rested]** - Displays full rested experience  
-**[exp:rested-short]** - Displays rested experience in kilo format  
-**[exp:percent]** - Displays % experience including 1 decimal  
+| Tag | Description | Example |
+| ----| ----------- | ------- |
+| `[exp:current]` | Current XP | 2000000 |  
+| `[exp:current-short]` | Current XP in kilo format | 2.0M |
+| `[exp:required]` | Total XP required | 4000000 |
+| `[exp:required-short]` | Total XP required in kilo format | 4.0M |
+| `[exp:rested]` | Rested XP | 10000000 |
+| `[exp:rested-short]` | Rested XP in kilo format | 10.0M |
+| `[exp:percent]` | Current XP % | 50% |
 
-## Misc Tags
+# Misc Tags
 
-**[level]** - Displays current level  
-**[company]** - Displays company name  
-**[job]** - Displays current job  
-**[distance]** - Displays distance to target in yalms  
+| Tag | Description |
+| ----| ----------- |
+| `[level]` | Current level |
+| `[company]` | Free Company tag | 
+| `[job]` | Abbreviated job name |  
+| `[distance]` | Distance to unit in yalms |
+| `[time-till-max-gp]` | Remaining time until GP is full. Only works for GP. Format is `mm:ss`. |
+| `[chocobo-time]` | Remaining time for the battle Chocobo. Format is `mm:ss`. |
