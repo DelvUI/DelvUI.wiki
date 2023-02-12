@@ -1,7 +1,7 @@
 
 # Format Groups
 
-You can have entirely different formats depending for players and NPCs.<br>
+You can have entirely different formats for players and NPCs.<br>
 To define a format group use `{unitType=<text>}` (possible unitTypes are `player` and `npc`).<br>
 A group defined for a unitType will be ignored for other unitTypes.<br>
 The text inside a format group can use text tags.<br>
