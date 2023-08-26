@@ -22,6 +22,7 @@ You can then go to the Profiles section and import your old .delvui files with t
 If you have a .delvui file that got corrupted, but you still have all the settings folder saved, you can use those files to reconstruct the last used profile:
 
 1. Close the game
+1. Backup `%AppData%\XIVLauncher\pluginConfigs\DelvUI` (just in case...)
 1. Delete all contents in `%AppData%\XIVLauncher\pluginConfigs\DelvUI`
 1. Copy all contents from your backup into `%AppData%\XIVLauncher\pluginConfigs\DelvUI`
 1. Delete  `%AppData%\XIVLauncher\pluginConfigs\DelvUI\Profiles`
