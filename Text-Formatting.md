@@ -69,12 +69,15 @@ Note: The examples are assuming the unit's max health is 100000 and it's current
 | Tag | Description | Example |
 | ----| ----------- | ------- |
 | `[health:current]` | Current HP | 50000 |
+| `[health:current-formatted]` | Current HP | 50,000 |
 | `[health:current-short]` | Current HP in kilo format | 50.0K |
 | `[health:max]` | Max HP | 100000 |
+| `[health:max-formatted]` | Max HP | 100,000 |
 | `[health:max-short]` | Max HP in kilo format | 100.0K |
 | `[health:percent]` | Current HP % | 50 |
 | `[health:percent-decimal]` | Current HP % including 1 decimal (100% displays as 100% still) | 50.0 |
 | `[health:deficit]` | Total HP missing (nothing is HP were full) | -50000 |
+| `[health:deficit-formatted]` | Total HP missing (nothing is HP were full) | -50,000 |
 | `[health:deficit-short]` | Total HP missing in kilo format (nothing is HP were full) | -50.0K |
 | `[health:current-percent]` | Current HP % if the unit is not at 100%, otherwise Current HP | 50% (100000 if HP were full) |
 | `[health:current-percent-short]` | Current % HP if the unit is not at 100%, otherwise Current HP in kilo format | 50% (100.0K if HP were full ) |
@@ -86,12 +89,15 @@ Note: The examples are assuming the unit's max mana is 10000 and it's current ma
 | Tag | Description | Example |
 | ----| ----------- | ------- |
 | `[mana:current]` | Current MP | 5000 |
+| `[mana:current-formatted]` | Current MP | 5,000 |
 | `[mana:current-short]` | Current MP/GP/CP in kilo format | 5.0K |
 | `[mana:max]` | Max MP/GP/CP | 10000 |
+| `[mana:max-formatted]` | Max MP/GP/CP | 10,000 |
 | `[mana:max-short]` | Max MP/GP/CP in kilo format | 10.0K |
 | `[mana:percent]` | Current MP/GP/CP % | 50 |
 | `[mana:percent-decimal]` | Current MP/GP/CP % including 1 decimal (100% displays as 100% still) | 50.0 |
 | `[mana:deficit]` | Total MP/GP/CP missing (nothing is MP/GP/CP were full) | -5000 |
+| `[mana:deficit-formatted]` | Total MP/GP/CP missing (nothing is MP/GP/CP were full) | -5,000 |
 | `[mana:deficit-short]` | Total MP/GP/CP missing in kilo format (nothing is HP were full) | -5.0K |
 | `[mana:current-percent]` | Current MP/GP/CP % if the unit is not at 100%, otherwise Current MP/GP/CP | 50% (10000 if HP were full) |
 | `[mana:current-percent-short]` | Current % MP/GP/CP if the unit is not at 100%, otherwise Current MP/GP/CP in kilo format | 50% (10.0K if HP were full ) |
@@ -102,10 +108,13 @@ Note: The examples are assuming the player's experience in their current level i
 | Tag | Description | Example |
 | ----| ----------- | ------- |
 | `[exp:current]` | Current XP | 2000000 |  
+| `[exp:current-formatted]` | Current XP | 2,000,000 |  
 | `[exp:current-short]` | Current XP in kilo format | 2.0M |
 | `[exp:required]` | Total XP required | 4000000 |
+| `[exp:required-formatted]` | Total XP required | 4,000,000 |
 | `[exp:required-short]` | Total XP required in kilo format | 4.0M |
-| `[exp:rested]` | Rested XP | 10000000 |
+| `[exp:rested]` | Rested XP | 1000000 |
+| `[exp:rested-formatted]` | Rested XP | 1,000,000 |
 | `[exp:rested-short]` | Rested XP in kilo format | 10.0M |
 | `[exp:percent]` | Current XP % | 50 |
 
@@ -114,8 +123,9 @@ Note: The examples are assuming the player's experience in their current level i
 | Tag | Description |
 | ----| ----------- |
 | `[level]` | Current level |
-| `[company]` | Free Company tag | 
-| `[job]` | Abbreviated job name |  
+| `[company]` | Free Company tag |
+| `[job]` | Abbreviated job name |
+| `[job-full]` | Job name |
 | `[distance]` | Distance to unit in yalms |
 | `[time-till-max-gp]` | Remaining time until GP is full. Only works for GP. Format is `mm:ss`. |
 | `[chocobo-time]` | Remaining time for the battle Chocobo. Format is `mm:ss`. |
