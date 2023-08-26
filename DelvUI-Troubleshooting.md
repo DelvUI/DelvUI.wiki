@@ -13,6 +13,7 @@ We also recommend everyone to regularly backup their plugin settings to prevent 
 1. Re-open game
 
 This should restore your last used settings. The profile will be named `Restored Profile`.
+
 You can then go to the Profiles section and import your old .delvui files with the "Import from File" button.
 
 
