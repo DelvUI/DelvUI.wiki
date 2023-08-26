@@ -3,7 +3,7 @@
 In v2.0.0.0+ we added a feature that automatically backups your settings every time a new version is installed.
 You can find them in `%AppData%\XIVLauncher\pluginConfigs\DelvUI\Backups`.
 
-We also recommend everyone to regularly backup their plugin settings to prevent data loss.
+We also recommend everyone to regularly backup their plugin settings to prevent data loss. The JustBackup plugin from the Dalamud list is a good way of doing that.
 
 ## DelvUI not loading / Profiles section is missing
 
