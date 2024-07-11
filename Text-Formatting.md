@@ -28,6 +28,7 @@ Note: The examples are assuming the unit's name is "John Doe".
 | `[name:first]` | First name | John |
 | `[name:last]` | Last name | Doe |
 | `[name:initials]` | Initials | J. D. |
+| `[name:abbreviate]` | Abbreviates every word | J. D. |
 
 ### Player only
 They behave exactly like the generic tags, but will only display if the unit is a player.<br>
@@ -75,6 +76,7 @@ Note: The examples are assuming the unit's max health is 100000 and it's current
 | `[health:max-formatted]` | Max HP | 100,000 |
 | `[health:max-short]` | Max HP in kilo format | 100.0K |
 | `[health:percent]` | Current HP % | 50 |
+| `[health:percent-hidden]` | Current HP %. Empty if health is 0 or maxed. | 50 |
 | `[health:percent-decimal]` | Current HP % including 1 decimal (100% displays as 100% still) | 50.0 |
 | `[health:deficit]` | Total HP missing (nothing is HP were full) | -50000 |
 | `[health:deficit-formatted]` | Total HP missing (nothing is HP were full) | -50,000 |
@@ -123,6 +125,7 @@ Note: The examples are assuming the player's experience in their current level i
 | Tag | Description |
 | ----| ----------- |
 | `[level]` | Current level |
+| `[level:hidden]` | Current level. Empty if the unit's level can not be obtained. |
 | `[company]` | Free Company tag |
 | `[job]` | Abbreviated job name |
 | `[job-full]` | Job name |
