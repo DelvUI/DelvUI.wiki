@@ -127,6 +127,7 @@ Note: The examples are assuming the player's experience in their current level i
 | `[level]` | Current level |
 | `[level:hidden]` | Current level. Empty if the unit's level can not be obtained. |
 | `[company]` | Free Company tag |
+| `[company-formatted]` | Free Company tag including the "«  »" |
 | `[job]` | Abbreviated job name |
 | `[job-full]` | Job name |
 | `[distance]` | Distance to unit in yalms |
