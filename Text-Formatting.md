@@ -125,7 +125,7 @@ Note: The examples are assuming the player's experience in their current level i
 | Tag | Description |
 | ----| ----------- |
 | `[level]` | Current level |
-| `[level:adjusted]` | Adjusted Level (for stuff like Crescent Occult). |
+| `[level:adjusted]` | Adjusted Level (for stuff like FATEs or Crescent Occult). |
 | `[level:hidden]` | Current level. Empty if the unit's level can not be obtained. |
 | `[company]` | Free Company tag |
 | `[company-formatted]` | Free Company tag including the "«  »" |
